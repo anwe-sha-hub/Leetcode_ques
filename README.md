@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0709-to-lower-case) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0856-score-of-parentheses](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1021-remove-outermost-parentheses) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0645-set-mismatch) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0733-flood-fill) |
 | [0792-binary-search](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0792-binary-search) |
 | [0860-lemonade-change](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0860-lemonade-change) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0904-fruit-into-baskets](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0645-set-mismatch) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0977-squares-of-a-sorted-array](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1202-smallest-string-with-swaps) |
@@ -533,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -589,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -673,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0721-accounts-merge) |
 | [0785-is-graph-bipartite](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1202-smallest-string-with-swaps) |
