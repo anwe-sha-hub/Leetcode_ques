@@ -824,6 +824,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0181-employees-earning-more-than-their-managers](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0182-duplicate-emails) |
 | [0595-big-countries](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/0595-big-countries) |
+| [1084-sales-analysis-iii](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1084-sales-analysis-iii) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1757-recyclable-and-low-fat-products) |
