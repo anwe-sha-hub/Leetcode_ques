@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3886-sum-of-sortable-integers](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -673,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
