@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -689,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/2574-left-and-right-sum-differences) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anwe-sha-hub/Leetcode_ques/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
